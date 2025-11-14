@@ -1,8 +1,8 @@
 version: 2
 sources:
   - name: raw_qwt
-    database: "{{env_var('DBT_RAWDB_NAME','QWT_DEV')}}"
-    schema: "{{env_var('DBT_SCHEMA_NAME','RAW_DEV')}}"
+    database: "{{env_var('DBT_SCHEMA_NAME','QWT_DEV')}}"
+    schema: "{{env_var('DBT_RAW_NAME','RAW_DEV')}}"
     tables:
       - name: customers
       - name : products
