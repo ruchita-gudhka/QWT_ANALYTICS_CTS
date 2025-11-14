@@ -1,0 +1,11 @@
+packages:
+  - name: dbt_date
+    package: godatadriven/dbt_date
+    version: 0.16.0
+  - name: dq_tools
+    package: infinitelambda/dq_tools
+    version: 1.8.0
+  - name: dbt_utils
+    package: dbt-labs/dbt_utils
+    version: 1.3.2
+sha1_hash: 1951e3598bf6e42debde2ee5a3285986fa49b3d6
